@@ -2,7 +2,7 @@
   "server": [
     {
       "title": "Добро пожаловать на сервер PL and MR!",
-      "date": "11.09.1488",
+      "date": "15.12.2026",
       "text": "pomidor",
       "image": "https://calorizator.ru/sites/default/files/imagecache/product_512/product/cucumber-1.jpg"
     }
@@ -10,9 +10,9 @@
   "launcher": [
     {
       "title": "Perl Launcher v1.0 — Официальный клиент",
-      "date": "67.67.67",
+      "date": "15.12.2026",
       "text": "Лаунчер сам скачивает актуальную сборку модов, подключает ресурспак, добавляет сервер в список и поддерживает выбор цветовых тем.",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-xGtMdjVLNdn8xa5Vi1beKV3lGuvOI7UGnaGin_DpBA&s"
+      "image": ""
     }
   ],
   "news": [
